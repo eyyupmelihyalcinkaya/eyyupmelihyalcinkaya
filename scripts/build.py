@@ -404,7 +404,7 @@ def main():
     for mode, t in THEMES.items():
         (OUT / f"neofetch-{mode}.svg").write_text(header(t), encoding="utf-8")
         (OUT / f"logs-{mode}.svg").write_text(logs(t), encoding="utf-8")
-        (OUT / f"stack-{mode}.svg").write_text(stack(t), encoding="utf-8")
+        (OUT / f"stack-yaml-{mode}.svg").write_text(stack(t), encoding="utf-8")
         for p in PROJECTS:
             (OUT / f"card-{p[0]}-{mode}.svg").write_text(card(p, t), encoding="utf-8")
     for f in sorted(OUT.glob("*.svg")):

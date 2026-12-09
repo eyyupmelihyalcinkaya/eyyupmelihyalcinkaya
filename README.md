@@ -40,8 +40,8 @@ I was on the team behind [chat.akdeniz.edu.tr](https://chat.akdeniz.edu.tr), a R
 ### `$ cat stack.yaml`
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
-  <img alt="Backend: C#, .NET 8, Python, FastAPI, Flask. Data: PostgreSQL, Redis, Qdrant, pgvector, RabbitMQ. AI: RAG, vLLM, semantic cache, YOLO, OpenCV. Ops: Docker, GitHub Actions, Linux, Next.js" src="assets/stack-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-yaml-dark.svg">
+  <img alt="Backend: C#, .NET 8, Python, FastAPI, Flask. Data: PostgreSQL, Redis, Qdrant, pgvector, RabbitMQ. AI: RAG, vLLM, semantic cache, YOLO, OpenCV. Ops: Docker, GitHub Actions, Linux, Next.js" src="assets/stack-yaml-light.svg" width="100%">
 </picture>
 
 ### `$ git log --graph`
